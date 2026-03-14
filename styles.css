@@ -1,0 +1,215 @@
+/* #09637E */
+/* #088395 */
+/* #7AB2B2 */
+/* #EBF4F6 */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body, button, input {
+    font-family: "Roboto", sans-serif;
+    font-size: 1.5rem;
+}
+
+body {
+    background-color: #F7F1DE;
+    margin: 0.5rem auto;
+    max-width: 78rem;
+}
+
+
+p {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+h5 {
+    font-size: 1.5rem;
+}
+
+h2 {
+    font-weight: 500;
+}
+
+#header {
+    margin: 1rem 0rem;
+    font-size: 1.5rem;
+    grid-area: header;
+}
+
+#header-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header-div hr {
+    flex-basis: 100%;
+    display: none;
+}
+
+#navbar-home {
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+#navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+#navbar li {
+    float: left;
+    padding: 1rem;
+}
+
+#navbar li a:hover {
+    text-decoration: underline;
+}
+
+#navbar-contact {
+    padding: 0.75rem 1.25rem;
+    color: #fff;
+    border-radius: 8px;
+    border: 0px;
+    background-color: #B87C4C;
+}
+
+#navbar-contact:hover {
+    background-color: #A8BBA3;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#hamburger {
+    display: none;
+}
+
+#about-me-div {
+    text-align: center;
+}
+
+#about-me-div h1 {
+    color: #CC561E;
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+#about-me-div p {
+    margin-top: 0.75rem;
+}
+
+#hero-img {
+    border-radius: 100%;
+    width: 15rem;
+    margin: auto;
+    text-align: center;
+    border: 2px solid #B87C4C;
+}
+
+#fun-fact-btn {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    color: #fff;
+    border-radius: 8px;
+    border: 0px;
+    background-color: #B87C4C;
+    font-size: 1.25rem;
+}
+
+#fun-fact-btn:hover {
+    cursor: pointer;
+}
+
+#fun-fact {
+    display: none
+}
+
+#hobbies-div {
+    display: flex;
+    gap: 1rem;
+}
+
+#hobbies-div h5 {
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+}
+
+#hobbies-div p {
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.hobby-card {
+    flex: 1;
+}
+
+.hobby-card img {
+    border-radius: 0.5rem;
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+#contact-me {
+    text-align: center;
+}
+
+#contact-me h5 {
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+}
+
+#contact-me-div a {
+    color: #CC561E;
+}
+
+footer {
+    margin: 3rem 0rem;
+    text-align:  center;
+    font-size: 1rem;
+}
+
+@media only screen and (max-width: 80rem) {
+    body {
+        width: auto;
+        margin: 0.5rem 1rem;
+    }
+
+    #header-div {
+        flex-wrap: wrap;
+    }
+
+    #navbar {
+        display: none;
+    }
+
+    #navbar.responsive {
+        display: flex;
+        flex-basis: 100%;
+        flex-direction: column;
+    }
+
+    #header-div hr.responsive {
+        display: block;
+    }
+    
+    #hamburger {
+        display: block;
+        font-size: 2rem;
+        padding: 1.5rem;
+    }
+}
+
+@media only screen and (max-width: 45rem) {
+    #hobbies-div {
+        flex-direction: column;
+    }
+}
